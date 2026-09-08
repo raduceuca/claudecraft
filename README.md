@@ -1,6 +1,6 @@
-# Claude Code Project Template
+# claudecraft
 
-A boilerplate for Claude Code / agent-driven development with React, TypeScript, Vite, DaisyUI, and Bun.
+A designer-first boilerplate for building with Claude Code: React, TypeScript, Vite, DaisyUI, Bun. Site and docs at [claudecraft.dev](https://claudecraft.dev). Fastest start: `bun create claudecraft my-app`.
 
 ## Features
 
@@ -34,7 +34,7 @@ bun dev
 ### Option 2: Copy manually
 
 ```bash
-cp -r claude-code-template my-project
+cp -r claudecraft my-project
 cd my-project
 rm -rf .git scripts
 bun install
