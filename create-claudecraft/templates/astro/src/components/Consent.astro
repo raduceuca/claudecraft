@@ -1,0 +1,52 @@
+---
+// The cookie question, once per browser: shown until the visitor answers, and again from the
+// footer's button (data-consent="open"). Refusing takes the same one press as allowing.
+import { copy, localePath } from '@/i18n';
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+const ui = copy(locale);
+---
+
+<section
+  id="consent"
+  hidden
+  aria-label={ui.consentOpen}
+  class="fixed inset-x-4 bottom-[max(1rem,env(safe-area-inset-bottom))] z-40 mx-auto max-w-sm border border-[var(--color-rule)] bg-[var(--color-paper)] p-4 text-sm sm:start-auto sm:mx-0"
+>
+  <p>
+    {ui.consentBody} <a href={localePath(locale, '/privacy/')}>{ui.privacy}</a>
+  </p>
+  <div class="mt-3 flex gap-3">
+    <button
+      type="button"
+      data-consent="yes"
+      class="min-h-11 flex-1 cursor-pointer border border-[var(--color-ink)] px-3"
+    >
+      {ui.consentYes}
+    </button>
+    <button
+      type="button"
+      data-consent="no"
+      class="min-h-11 flex-1 cursor-pointer border border-[var(--color-ink)] px-3"
+    >
+      {ui.consentNo}
+    </button>
+  </div>
+</section>
+
+<script>
+  import { answer, decide, type Answer } from '@/lib/consent';
+
+  const box = document.getElementById('consent');
+  if (box && !answer()) box.hidden = false;
+  document.addEventListener('click', (event) => {
+    const choice = (event.target as Element | null)?.closest<HTMLElement>('[data-consent]')?.dataset.consent;
+    if (!box || !choice) return;
+    if (choice !== 'open') decide(choice as Answer);
+    box.hidden = choice !== 'open';
+  });
+</script>

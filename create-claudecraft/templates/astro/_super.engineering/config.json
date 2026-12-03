@@ -1,0 +1,8 @@
+{
+  "setup": ["npm install"],
+  "run": [
+    { "name": "dev", "commands": ["npm run dev"], "default": true },
+    { "name": "build", "commands": ["npm run build"] },
+    { "name": "preview", "commands": ["npm run build && npm run preview"] }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "name": "עברית",
+    "english": "Hebrew",
+    "hreflang": "he",
+    "ogLocale": "he_IL",
+    "dir": "rtl",
+    "font": "system"
+  },
+  "description": "{{ONE_SENTENCE}}",
+  "ui": {
+    "skipToContent": "דילוג לתוכן",
+    "language": "שפה",
+    "about": "אודות",
+    "aboutTitle": "אודות {site}",
+    "aboutDescription": "מה זה {site} ולמי הוא מיועד.",
+    "notFoundTitle": "הדף לא נמצא",
+    "notFoundBody": "הדף הזה לא קיים. שאר האתר עדיין כאן.",
+    "backHome": "חזרה אל {site}",
+    "ogAlt": "תמונת שיתוף של {site}",
+    "consentBody": "קובצי Cookie לניתוח מבחינים בין מבקר חוזר למבקר חדש. לאשר אותם?",
+    "consentYes": "אישור",
+    "consentNo": "דחייה",
+    "consentOpen": "הגדרות Cookie",
+    "privacy": "פרטיות",
+    "privacyDescription": "מה {site} רושם על ביקור, ולמי פונים בשאלות.",
+    "privacyBody": "Privacy text to write: name who runs {site}, each analytics tool it loads, what each records, and how to reach you."
+  }
+}

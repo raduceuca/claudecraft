@@ -1,0 +1,30 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { copy, localePath, localeStaticPaths, siteNameFor } from '@/i18n';
+import { siteName } from '../../../site.config.mjs';
+
+export const getStaticPaths = localeStaticPaths;
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+const ui = copy(locale);
+---
+
+<BaseLayout locale={locale} title={siteNameFor(locale)} description={ui.description}>
+  <main id="main" class="mx-auto flex w-full max-w-xl flex-1 flex-col justify-center gap-8 px-6 py-16">
+    <header class="motion-rise space-y-4">
+      <h1 class="text-4xl sm:text-5xl">
+        <bdi>{siteName}</bdi>
+      </h1>
+      <div class="motion-rule h-px w-24 bg-[var(--color-accent)]" aria-hidden="true"></div>
+      <p class="max-w-prose text-[var(--color-muted)]">{ui.description}</p>
+    </header>
+
+    <nav class="motion-rise text-sm" style="animation-delay: 80ms">
+      <a href={localePath(locale, '/about/')}>{ui.about}</a>
+    </nav>
+  </main>
+</BaseLayout>

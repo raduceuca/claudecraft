@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "name": "العربية",
+    "english": "Arabic",
+    "hreflang": "ar",
+    "ogLocale": "ar_AR",
+    "dir": "rtl",
+    "font": "system"
+  },
+  "description": "{{ONE_SENTENCE}}",
+  "ui": {
+    "skipToContent": "انتقل إلى المحتوى",
+    "language": "اللغة",
+    "about": "عن الموقع",
+    "aboutTitle": "عن {site}",
+    "aboutDescription": "ما هو {site} ولمن هو موجّه.",
+    "notFoundTitle": "الصفحة غير موجودة",
+    "notFoundBody": "هذه الصفحة غير موجودة. بقية الموقع ما زالت هنا.",
+    "backHome": "العودة إلى {site}",
+    "ogAlt": "صورة مشاركة {site}",
+    "consentBody": "ملفات تعريف الارتباط التحليلية تميّز الزائر العائد من الجديد. هل تسمح بها؟",
+    "consentYes": "سماح",
+    "consentNo": "رفض",
+    "consentOpen": "إعدادات ملفات تعريف الارتباط",
+    "privacy": "الخصوصية",
+    "privacyDescription": "ما الذي يسجّله {site} عن الزيارة، ومن تسأل عنه.",
+    "privacyBody": "Privacy text to write: name who runs {site}, each analytics tool it loads, what each records, and how to reach you."
+  }
+}

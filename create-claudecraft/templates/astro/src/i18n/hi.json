@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "name": "हिन्दी",
+    "english": "Hindi",
+    "hreflang": "hi",
+    "ogLocale": "hi_IN",
+    "dir": "ltr",
+    "font": "system"
+  },
+  "description": "{{ONE_SENTENCE}}",
+  "ui": {
+    "skipToContent": "मुख्य सामग्री पर जाएँ",
+    "language": "भाषा",
+    "about": "परिचय",
+    "aboutTitle": "{site} के बारे में",
+    "aboutDescription": "{site} क्या है और किसके लिए है।",
+    "notFoundTitle": "पेज नहीं मिला",
+    "notFoundBody": "यह पेज मौजूद नहीं है। बाकी साइट अब भी यहीं है।",
+    "backHome": "{site} पर वापस जाएँ",
+    "ogAlt": "{site} का शेयर कार्ड",
+    "consentBody": "एनालिटिक्स कुकीज़ लौटने वाले विज़िटर को नए से अलग पहचानती हैं। अनुमति दें?",
+    "consentYes": "अनुमति दें",
+    "consentNo": "अस्वीकार करें",
+    "consentOpen": "कुकी सेटिंग",
+    "privacy": "गोपनीयता",
+    "privacyDescription": "{site} किसी विज़िट के बारे में क्या दर्ज करता है, और इस बारे में किससे पूछें।",
+    "privacyBody": "Privacy text to write: name who runs {site}, each analytics tool it loads, what each records, and how to reach you."
+  }
+}

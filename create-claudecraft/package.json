@@ -1,7 +1,7 @@
 {
   "name": "create-claudecraft",
-  "version": "1.0.0",
-  "description": "Designer-first boilerplate for Claude Code. 27 skills, 7 commands, 32 themes. The robots are here.",
+  "version": "2.0.0",
+  "description": "Design-first starter & guardrails for coding agents. Astro 7 or React 19, Tailwind 4 tokens, and pixel-grounded G1–G20 design quality.",
   "type": "module",
   "bin": {
     "create-claudecraft": "./bin/cli.js"
@@ -9,57 +9,48 @@
   "files": [
     "bin",
     "dist",
+    "lib",
     "templates",
-    "README.md"
+    "!templates/astro/node_modules",
+    "!templates/astro/dist",
+    "!templates/astro/.astro",
+    "!templates/astro/.env",
+    "!templates/astro/.dev.vars",
+    "!templates/astro/.wrangler",
+    "!templates/react/node_modules",
+    "!templates/react/dist",
+    "!templates/react/.env",
+    "!templates/react/.env.local",
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
-    "build": "bun run test && tsc",
-    "dev": "tsc --watch",
+    "build": "tsc",
+    "prepare": "tsc",
     "start": "node bin/cli.js",
-    "test": "vitest run",
-    "test:watch": "vitest",
-    "test:coverage": "vitest run --coverage",
-    "prepublishOnly": "bun run build"
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
   },
   "keywords": [
-    "claude",
+    "claudecraft",
     "claude-code",
-    "ai",
-    "boilerplate",
+    "codex",
+    "cursor",
+    "agents",
+    "design-quality",
+    "astro",
     "react",
+    "vite",
     "typescript",
     "tailwind",
-    "daisyui",
+    "boilerplate",
     "create",
-    "cli",
-    "designer",
-    "vite",
-    "bun",
-    "anthropic",
-    "skills",
-    "agents"
+    "cli"
   ],
   "author": {
     "name": "Radu Ceuca",
     "url": "https://x.com/raduceuca"
   },
-  "contributors": [
-    {
-      "name": "Jesse Vincent (obra)",
-      "url": "https://github.com/obra/superpowers",
-      "contribution": "Superpowers skills collection"
-    },
-    {
-      "name": "Vercel",
-      "url": "https://vercel.com/design",
-      "contribution": "React best practices"
-    },
-    {
-      "name": "Chris Wiles",
-      "url": "https://github.com/ChrisWiles",
-      "contribution": "Testing patterns"
-    }
-  ],
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -71,26 +62,19 @@
   },
   "homepage": "https://claudecraft.dev",
   "engines": {
-    "node": ">=18.0.0"
-  },
-  "devDependencies": {
-    "@types/figlet": "^1.5.8",
-    "@types/fs-extra": "^11.0.4",
-    "@types/gradient-string": "^1.1.6",
-    "@types/node": "^20.11.0",
-    "typescript": "^5.3.3",
-    "vitest": "^2.1.4",
-    "@vitest/coverage-v8": "^2.1.4"
+    "node": ">=22.12.0"
   },
   "dependencies": {
-    "@clack/prompts": "^0.7.0",
-    "figlet": "^1.7.0",
-    "fs-extra": "^11.2.0",
-    "gradient-string": "^2.0.2",
-    "ink": "^6.6.0",
-    "ink-select-input": "^6.2.0",
-    "ink-text-input": "^6.0.0",
-    "picocolors": "^1.0.0",
-    "react": "^19.2.3"
+    "gradient-string": "3.0.0",
+    "ink": "8.0.0",
+    "ink-select-input": "6.2.0",
+    "ink-text-input": "6.0.0",
+    "react": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/gradient-string": "1.1.6",
+    "@types/node": "26.6.6",
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
   }
 }

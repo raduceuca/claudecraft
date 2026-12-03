@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "name": "English",
+    "english": "English",
+    "hreflang": "en",
+    "ogLocale": "en_US",
+    "dir": "ltr",
+    "font": "mono"
+  },
+  "description": "{{ONE_SENTENCE}}",
+  "ui": {
+    "skipToContent": "Skip to content",
+    "language": "Language",
+    "about": "About",
+    "aboutTitle": "About {site}",
+    "aboutDescription": "What {site} is and who it is for.",
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "This page does not exist. The rest of the site is still here.",
+    "backHome": "Back to {site}",
+    "ogAlt": "{site} share card",
+    "consentBody": "Analytics cookies tell a returning visitor from a new one. Allow them?",
+    "consentYes": "Allow",
+    "consentNo": "Refuse",
+    "consentOpen": "Cookie settings",
+    "privacy": "Privacy",
+    "privacyDescription": "What {site} records about a visit, and who to ask about it.",
+    "privacyBody": "Privacy text to write: name who runs {site}, each analytics tool it loads, what each records, and how to reach you."
+  }
+}

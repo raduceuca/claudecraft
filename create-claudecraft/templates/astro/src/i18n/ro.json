@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "name": "Română",
+    "english": "Romanian",
+    "hreflang": "ro",
+    "ogLocale": "ro_RO",
+    "dir": "ltr",
+    "font": "mono"
+  },
+  "description": "{{ONE_SENTENCE}}",
+  "ui": {
+    "skipToContent": "Sari la conținut",
+    "language": "Limbă",
+    "about": "Despre",
+    "aboutTitle": "Despre {site}",
+    "aboutDescription": "Ce este {site} și cui i se adresează.",
+    "notFoundTitle": "Pagina nu a fost găsită",
+    "notFoundBody": "Această pagină nu există. Restul site-ului e tot aici.",
+    "backHome": "Înapoi la {site}",
+    "ogAlt": "Imagine de previzualizare pentru {site}",
+    "consentBody": "Cookie-urile de analiză deosebesc un vizitator care revine de unul nou. Le permiți?",
+    "consentYes": "Permit",
+    "consentNo": "Refuz",
+    "consentOpen": "Setări cookie-uri",
+    "privacy": "Confidențialitate",
+    "privacyDescription": "Ce înregistrează {site} despre o vizită și pe cine întrebi.",
+    "privacyBody": "Privacy text to write: name who runs {site}, each analytics tool it loads, what each records, and how to reach you."
+  }
+}
