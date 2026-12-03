@@ -59,7 +59,7 @@ export function TerminalHeader() {
             <span className="text-white/60">■</span> K
           </span>
           <span className="text-base-content/20">|</span>
-          <span className="text-success">REV 1.0.0</span>
+          <span className="text-success">REV 2.0.0</span>
           <span className="text-base-content/20">|</span>
           <span>{today}</span>
           <span className="text-base-content/20">|</span>

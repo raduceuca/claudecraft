@@ -29,7 +29,7 @@ describe('TerminalHeader', () => {
   it('shows version number', () => {
     render(<TerminalHeader />)
 
-    expect(screen.getByText('REV 1.0.0')).toBeInTheDocument()
+    expect(screen.getByText('REV 2.0.0')).toBeInTheDocument()
   })
 
   it('renders CMYK color indicators', () => {
