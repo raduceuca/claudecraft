@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "name": "日本語",
+    "english": "Japanese",
+    "hreflang": "ja",
+    "ogLocale": "ja_JP",
+    "dir": "ltr",
+    "font": "system"
+  },
+  "description": "{{ONE_SENTENCE}}",
+  "ui": {
+    "skipToContent": "本文へスキップ",
+    "language": "言語",
+    "about": "概要",
+    "aboutTitle": "{site}について",
+    "aboutDescription": "{site}とは何か、誰のためのサイトか。",
+    "notFoundTitle": "ページが見つかりません",
+    "notFoundBody": "お探しのページは存在しません。ほかのページは引き続きご覧いただけます。",
+    "backHome": "{site}に戻る",
+    "ogAlt": "{site}のシェア画像",
+    "consentBody": "分析用Cookieは、再訪問と初回訪問を見分けます。許可しますか？",
+    "consentYes": "許可する",
+    "consentNo": "拒否する",
+    "consentOpen": "Cookie設定",
+    "privacy": "プライバシー",
+    "privacyDescription": "{site}が訪問について記録する内容と、問い合わせ先。",
+    "privacyBody": "Privacy text to write: name who runs {site}, each analytics tool it loads, what each records, and how to reach you."
+  }
+}

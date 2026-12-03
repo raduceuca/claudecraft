@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "name": "Türkçe",
+    "english": "Turkish",
+    "hreflang": "tr",
+    "ogLocale": "tr_TR",
+    "dir": "ltr",
+    "font": "mono"
+  },
+  "description": "{{ONE_SENTENCE}}",
+  "ui": {
+    "skipToContent": "İçeriğe geç",
+    "language": "Dil",
+    "about": "Hakkında",
+    "aboutTitle": "{site} hakkında",
+    "aboutDescription": "{site} nedir ve kimin içindir.",
+    "notFoundTitle": "Sayfa bulunamadı",
+    "notFoundBody": "Bu sayfa mevcut değil. Sitenin geri kalanı hâlâ burada.",
+    "backHome": "{site} ana sayfasına dön",
+    "ogAlt": "{site} paylaşım görseli",
+    "consentBody": "Analiz çerezleri, geri gelen ziyaretçiyi yenisinden ayırır. İzin veriyor musunuz?",
+    "consentYes": "İzin ver",
+    "consentNo": "Reddet",
+    "consentOpen": "Çerez ayarları",
+    "privacy": "Gizlilik",
+    "privacyDescription": "{site} bir ziyaret hakkında neyi kaydeder ve bunu kime sorabilirsiniz.",
+    "privacyBody": "Privacy text to write: name who runs {site}, each analytics tool it loads, what each records, and how to reach you."
+  }
+}

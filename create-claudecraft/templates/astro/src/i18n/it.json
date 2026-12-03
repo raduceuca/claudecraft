@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "name": "Italiano",
+    "english": "Italian",
+    "hreflang": "it",
+    "ogLocale": "it_IT",
+    "dir": "ltr",
+    "font": "mono"
+  },
+  "description": "{{ONE_SENTENCE}}",
+  "ui": {
+    "skipToContent": "Vai al contenuto",
+    "language": "Lingua",
+    "about": "Informazioni",
+    "aboutTitle": "Informazioni su {site}",
+    "aboutDescription": "Cos’è {site} e a chi si rivolge.",
+    "notFoundTitle": "Pagina non trovata",
+    "notFoundBody": "Questa pagina non esiste. Il resto del sito è ancora qui.",
+    "backHome": "Torna a {site}",
+    "ogAlt": "Immagine di anteprima di {site}",
+    "consentBody": "I cookie di analisi distinguono chi torna da chi arriva per la prima volta. Li consenti?",
+    "consentYes": "Consenti",
+    "consentNo": "Rifiuta",
+    "consentOpen": "Impostazioni dei cookie",
+    "privacy": "Privacy e dati",
+    "privacyDescription": "Che cosa registra {site} di una visita e a chi chiedere.",
+    "privacyBody": "Privacy text to write: name who runs {site}, each analytics tool it loads, what each records, and how to reach you."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "name": "Nederlands",
+    "english": "Dutch",
+    "hreflang": "nl",
+    "ogLocale": "nl_NL",
+    "dir": "ltr",
+    "font": "mono"
+  },
+  "description": "{{ONE_SENTENCE}}",
+  "ui": {
+    "skipToContent": "Direct naar de inhoud",
+    "language": "Taal",
+    "about": "Over",
+    "aboutTitle": "Over {site}",
+    "aboutDescription": "Wat {site} is en voor wie.",
+    "notFoundTitle": "Pagina niet gevonden",
+    "notFoundBody": "Deze pagina bestaat niet. De rest van de site is er gewoon nog.",
+    "backHome": "Terug naar {site}",
+    "ogAlt": "Deelafbeelding van {site}",
+    "consentBody": "Analytische cookies onderscheiden een terugkerende bezoeker van een nieuwe. Toestaan?",
+    "consentYes": "Toestaan",
+    "consentNo": "Weigeren",
+    "consentOpen": "Cookie-instellingen",
+    "privacy": "Privacybeleid",
+    "privacyDescription": "Wat {site} over een bezoek vastlegt, en bij wie je daarover terechtkunt.",
+    "privacyBody": "Privacy text to write: name who runs {site}, each analytics tool it loads, what each records, and how to reach you."
+  }
+}

@@ -1,0 +1,5 @@
+[
+  { "label": "dev", "command": "npm run dev", "use_new_terminal": true },
+  { "label": "build", "command": "npm run build" },
+  { "label": "preview", "command": "npm run build && npm run preview", "use_new_terminal": true }
+]

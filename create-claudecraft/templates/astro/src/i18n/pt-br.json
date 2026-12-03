@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "name": "Português (Brasil)",
+    "english": "Portuguese (Brazil)",
+    "hreflang": "pt-BR",
+    "ogLocale": "pt_BR",
+    "dir": "ltr",
+    "font": "mono"
+  },
+  "description": "{{ONE_SENTENCE}}",
+  "ui": {
+    "skipToContent": "Pular para o conteúdo",
+    "language": "Idioma",
+    "about": "Sobre",
+    "aboutTitle": "Sobre {site}",
+    "aboutDescription": "O que é {site} e para quem é.",
+    "notFoundTitle": "Página não encontrada",
+    "notFoundBody": "Esta página não existe. O restante do site continua aqui.",
+    "backHome": "Voltar para {site}",
+    "ogAlt": "Imagem de compartilhamento de {site}",
+    "consentBody": "Os cookies de análise distinguem quem volta de quem chega pela primeira vez. Permitir?",
+    "consentYes": "Permitir",
+    "consentNo": "Recusar",
+    "consentOpen": "Configurações de cookies",
+    "privacy": "Privacidade",
+    "privacyDescription": "O que {site} registra sobre uma visita e a quem perguntar.",
+    "privacyBody": "Privacy text to write: name who runs {site}, each analytics tool it loads, what each records, and how to reach you."
+  }
+}

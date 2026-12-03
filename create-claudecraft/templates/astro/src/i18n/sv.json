@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "name": "Svenska",
+    "english": "Swedish",
+    "hreflang": "sv",
+    "ogLocale": "sv_SE",
+    "dir": "ltr",
+    "font": "mono"
+  },
+  "description": "{{ONE_SENTENCE}}",
+  "ui": {
+    "skipToContent": "Hoppa till innehållet",
+    "language": "Språk",
+    "about": "Om",
+    "aboutTitle": "Om {site}",
+    "aboutDescription": "Vad {site} är och vem den är till för.",
+    "notFoundTitle": "Sidan hittades inte",
+    "notFoundBody": "Den här sidan finns inte. Resten av webbplatsen finns kvar.",
+    "backHome": "Tillbaka till {site}",
+    "ogAlt": "Delningsbild för {site}",
+    "consentBody": "Analyskakor skiljer en återkommande besökare från en ny. Tillåta dem?",
+    "consentYes": "Tillåt",
+    "consentNo": "Neka",
+    "consentOpen": "Kakinställningar",
+    "privacy": "Integritet",
+    "privacyDescription": "Vad {site} sparar om ett besök, och vem du kan fråga.",
+    "privacyBody": "Privacy text to write: name who runs {site}, each analytics tool it loads, what each records, and how to reach you."
+  }
+}

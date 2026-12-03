@@ -1,0 +1,10 @@
+node_modules
+dist
+.astro
+package-lock.json
+*.md
+public
+.cache
+claudecraft.json
+.claude/settings.local.json
+.impeccable

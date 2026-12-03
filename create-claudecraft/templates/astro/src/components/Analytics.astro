@@ -1,0 +1,49 @@
+---
+// Google Analytics and Microsoft Clarity, for the IDs set in `analytics` (site.config.mjs).
+// Both start without cookies; an earlier yes (src/lib/consent.ts) grants them at once.
+// Goes in <head>. Consent.astro asks the question.
+import { CONSENT_KEY } from '@/lib/consent';
+import { analytics } from '../../site.config.mjs';
+
+const { googleAnalytics } = analytics;
+const clarity = analytics.clarity && `https://www.clarity.ms/tag/${analytics.clarity}`;
+---
+
+{(googleAnalytics || clarity) && <script
+  is:inline
+  define:vars={{ googleAnalytics, clarity, key: CONSENT_KEY }}
+>
+  let state = 'denied';
+  try {
+    if (localStorage.getItem(key) === 'yes') state = 'granted';
+  } catch {}
+  if (googleAnalytics) {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () {
+      window.dataLayer.push(arguments);
+    };
+    window.gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: state,
+    });
+    window.gtag('js', new Date());
+    window.gtag('config', googleAnalytics);
+  }
+  if (clarity) {
+    window.clarity =
+      window.clarity ||
+      function () {
+        (window.clarity.q = window.clarity.q || []).push(arguments);
+      };
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.src = clarity;
+    document.head.append(tag);
+    window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: state });
+  }
+</script>}
+{googleAnalytics && (
+  <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${googleAnalytics}`} />
+)}

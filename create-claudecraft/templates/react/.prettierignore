@@ -1,0 +1,11 @@
+dist
+node_modules
+coverage
+package-lock.json
+bun.lock
+claudecraft.json
+.claude
+.codex
+.zed
+.super.engineering
+.vscode

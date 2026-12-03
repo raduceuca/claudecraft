@@ -1,0 +1,22 @@
+{
+  "$schema": "https://t3.codes/schema/t3.json",
+  "iconPath": "public/favicon.svg",
+  "scripts": [
+    {
+      "name": "Install",
+      "command": "npm install",
+      "icon": "configure",
+      "runOnWorktreeCreate": true,
+      "async": false
+    },
+    {
+      "name": "Dev",
+      "command": "npm run dev",
+      "icon": "play",
+      "previewUrl": "http://{{PROJECT_NAME}}.localhost:{{DEV_PORT}}/",
+      "autoOpenPreview": true
+    },
+    { "name": "Build", "command": "npm run build", "icon": "build" },
+    { "name": "Preview", "command": "npm run build && npm run preview", "icon": "play" }
+  ]
+}

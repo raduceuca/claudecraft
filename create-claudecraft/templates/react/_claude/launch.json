@@ -1,0 +1,13 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "{{PROJECT_NAME}}",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--", "--port", "{{DEV_PORT}}"],
+      "port": {{DEV_PORT}},
+      "autoPort": true,
+      "url": "http://{{PROJECT_NAME}}.localhost:{{DEV_PORT}}"
+    }
+  ]
+}

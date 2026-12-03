@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "name": "Українська",
+    "english": "Ukrainian",
+    "hreflang": "uk",
+    "ogLocale": "uk_UA",
+    "dir": "ltr",
+    "font": "mono"
+  },
+  "description": "{{ONE_SENTENCE}}",
+  "ui": {
+    "skipToContent": "Перейти до вмісту",
+    "language": "Мова",
+    "about": "Про сайт",
+    "aboutTitle": "Про сайт {site}",
+    "aboutDescription": "Що таке {site} і для кого він.",
+    "notFoundTitle": "Сторінку не знайдено",
+    "notFoundBody": "Такої сторінки не існує. Решта сайту на місці.",
+    "backHome": "Повернутися на {site}",
+    "ogAlt": "Зображення для соцмереж: {site}",
+    "consentBody": "Аналітичні cookie відрізняють відвідувача, який повернувся, від нового. Дозволити?",
+    "consentYes": "Дозволити",
+    "consentNo": "Відхилити",
+    "consentOpen": "Налаштування cookie",
+    "privacy": "Конфіденційність",
+    "privacyDescription": "Що {site} записує про відвідування і до кого звернутися із запитанням.",
+    "privacyBody": "Privacy text to write: name who runs {site}, each analytics tool it loads, what each records, and how to reach you."
+  }
+}

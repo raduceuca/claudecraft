@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "name": "Русский",
+    "english": "Russian",
+    "hreflang": "ru",
+    "ogLocale": "ru_RU",
+    "dir": "ltr",
+    "font": "mono"
+  },
+  "description": "{{ONE_SENTENCE}}",
+  "ui": {
+    "skipToContent": "Перейти к содержимому",
+    "language": "Язык",
+    "about": "О сайте",
+    "aboutTitle": "О сайте {site}",
+    "aboutDescription": "Что такое {site} и для кого он.",
+    "notFoundTitle": "Страница не найдена",
+    "notFoundBody": "Такой страницы нет. Остальной сайт на месте.",
+    "backHome": "Вернуться на {site}",
+    "ogAlt": "Изображение для соцсетей: {site}",
+    "consentBody": "Аналитические cookie отличают вернувшегося посетителя от нового. Разрешить?",
+    "consentYes": "Разрешить",
+    "consentNo": "Отклонить",
+    "consentOpen": "Настройки cookie",
+    "privacy": "Конфиденциальность",
+    "privacyDescription": "Что {site} записывает о посещении и к кому обратиться с вопросом.",
+    "privacyBody": "Privacy text to write: name who runs {site}, each analytics tool it loads, what each records, and how to reach you."
+  }
+}

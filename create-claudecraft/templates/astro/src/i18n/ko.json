@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "name": "한국어",
+    "english": "Korean",
+    "hreflang": "ko",
+    "ogLocale": "ko_KR",
+    "dir": "ltr",
+    "font": "system"
+  },
+  "description": "{{ONE_SENTENCE}}",
+  "ui": {
+    "skipToContent": "본문으로 건너뛰기",
+    "language": "언어",
+    "about": "소개",
+    "aboutTitle": "{site} 소개",
+    "aboutDescription": "{site}: 어떤 곳이고 누구를 위한 곳인지.",
+    "notFoundTitle": "페이지를 찾을 수 없습니다",
+    "notFoundBody": "이 페이지는 존재하지 않습니다. 사이트의 나머지 페이지는 그대로 있습니다.",
+    "backHome": "{site} 홈으로 돌아가기",
+    "ogAlt": "{site} 공유 이미지",
+    "consentBody": "분석 쿠키는 다시 온 방문자와 새 방문자를 구분합니다. 허용할까요?",
+    "consentYes": "허용",
+    "consentNo": "거부",
+    "consentOpen": "쿠키 설정",
+    "privacy": "개인정보",
+    "privacyDescription": "{site}가 방문에 대해 기록하는 내용과 문의할 곳.",
+    "privacyBody": "Privacy text to write: name who runs {site}, each analytics tool it loads, what each records, and how to reach you."
+  }
+}
