@@ -11,7 +11,7 @@ describe('CopyCommand', () => {
   it('renders the command text', () => {
     render(<CopyCommand>bun create claudecraft my-app</CopyCommand>)
 
-    expect(screen.getByText('bun create claudecraft my-app')).toBeInTheDocument()
+    expect(screen.getByRole('button')).toHaveTextContent('bun create claudecraft my-app')
   })
 
   it('shows copy icon by default', () => {

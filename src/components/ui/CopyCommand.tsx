@@ -34,7 +34,13 @@ export function CopyCommand({ children }: CopyCommandProps) {
           backgroundSize: '8px 8px, 100% 100%',
         }}
       >
-        {children}
+        {/* Wrap only between words, never inside a flag like --accent. */}
+        {children.split(' ').map((word, i) => (
+          <span key={i}>
+            {i > 0 && ' '}
+            <span className="whitespace-nowrap">{word}</span>
+          </span>
+        ))}
       </code>
       <span className="opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100" aria-hidden="true">
         {copied ? (

@@ -1,4 +1,5 @@
 // ASCII art generated with figlet 'ANSI Shadow' font
+import type { ReactNode } from 'react'
 
 // Get today's date in format YYYY.MM.DD
 const today = new Date().toISOString().split('T')[0].replace(/-/g, '.')
@@ -6,7 +7,8 @@ const today = new Date().toISOString().split('T')[0].replace(/-/g, '.')
 // Monospace font stack that handles box drawing well
 const monoFont = 'ui-monospace, "SF Mono", "Cascadia Code", "Fira Code", Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace'
 
-export function TerminalHeader() {
+/** `children` render under the logo, unscaled, inside the same terminal window. */
+export function TerminalHeader({ children }: { children?: ReactNode }) {
   return (
     <div className="rounded-lg overflow-hidden border border-base-300 bg-base-200 shadow-lg mb-12">
       {/* Terminal chrome */}
@@ -67,6 +69,7 @@ export function TerminalHeader() {
         </div>
         </div>
       </div>
+      {children}
     </div>
   )
 }

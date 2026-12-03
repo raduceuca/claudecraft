@@ -1,8 +1,13 @@
+import { useEffect, useState } from 'react'
+import { KitBuilder } from '@/components/features/KitBuilder'
+import { WizardReplay } from '@/components/features/WizardReplay'
 import { CodeBlock } from '@/components/ui/CodeBlock'
 import { CopyCommand } from '@/components/ui/CopyCommand'
 import { FilePreview } from '@/components/ui/FilePreview'
 import { TerminalHeader } from '@/components/ui/TerminalHeader'
+import { DEFAULT_ACCENT_ID, DEFAULT_TEMPLATE_ID, accentById, type AccentId, type TemplateId } from '@/data/kit'
 import { trackEvent } from '@/lib/clarity'
+import { hexToOklchVar } from '@/lib/oklch'
 
 const GATE_GROUPS = [
   {
@@ -49,12 +54,28 @@ const GATE_GROUPS = [
 
 export function HomePage() {
   const trackLink = (name: string) => () => trackEvent(`click_${name}`)
+  const [template, setTemplate] = useState<TemplateId>(DEFAULT_TEMPLATE_ID)
+  const [accent, setAccent] = useState<AccentId>(DEFAULT_ACCENT_ID)
+
+  // The page is dark, so it wears the accent the CLI uses for dark mode (Tailwind 400 on 950).
+  useEffect(() => {
+    const { dark, darkSoft } = accentById(accent)
+    const root = document.documentElement.style
+    root.setProperty('--p', hexToOklchVar(dark))
+    root.setProperty('--pc', hexToOklchVar(darkSoft))
+    return () => {
+      root.removeProperty('--p')
+      root.removeProperty('--pc')
+    }
+  }, [accent])
 
   return (
     <div className="min-h-dvh bg-base-100 text-base-content">
       <article className="max-w-3xl mx-auto px-6 py-20">
         {/* Terminal Header */}
-        <TerminalHeader />
+        <TerminalHeader>
+          <WizardReplay template={template} accent={accent} />
+        </TerminalHeader>
 
         {/* Intro */}
         <header className="mb-20 max-w-xl">
@@ -110,14 +131,6 @@ export function HomePage() {
           <CopyCommand>npx create-claudecraft</CopyCommand>
 
           <p className="text-sm text-base-content/50 mt-6 mb-2">
-            Non-interactive flags:
-          </p>
-          <div className="space-y-2">
-            <CopyCommand>npx create-claudecraft my-site --yes --template astro</CopyCommand>
-            <CopyCommand>npx create-claudecraft my-app --yes --template react</CopyCommand>
-          </div>
-
-          <p className="text-sm text-base-content/50 mt-6 mb-2">
             Already have a repo? Drop in <code className="font-mono text-primary">design.md</code>,{' '}
             <code className="font-mono text-primary">intent.md</code>, the{' '}
             <code className="font-mono text-primary">design-quality</code> skill, and the{' '}
@@ -140,36 +153,17 @@ export function HomePage() {
             Two templates, one design bar
           </h2>
           <p className="text-base-content/70 mb-6 text-pretty">
-            Choose the stack on step 1. Both ship with <code className="font-mono">AGENTS.md</code>,{' '}
+            Both ship with <code className="font-mono">AGENTS.md</code>,{' '}
             <code className="font-mono">design.md</code>, <code className="font-mono">intent.md</code>,{' '}
-            <code className="font-mono">design-quality</code>, Tailwind 4 CSS tokens, and a silent{' '}
-            <code className="font-mono">npm run verify</code> gate.
+            <code className="font-mono">design-quality</code>, and Tailwind 4 tokens.
           </p>
 
-          <div className="grid gap-4 md:grid-cols-2">
-            <div className="card bg-base-200 border border-base-content/10">
-              <div className="card-body p-5">
-                <span className="text-xs font-mono text-primary">--template astro</span>
-                <h3 className="card-title text-base mt-1">Astro 7 static site</h3>
-                <p className="text-sm text-base-content/65 text-pretty">
-                  For marketing, editorial, and local-business sites. Day-0 SEO/AEO (
-                  <code className="font-mono text-xs">llms.txt</code> + markdown twins), i18n, OG &amp;
-                  icon generators, Cloudflare Pages deploy, optional React 19 islands.
-                </p>
-              </div>
-            </div>
-
-            <div className="card bg-base-200 border border-base-content/10">
-              <div className="card-body p-5">
-                <span className="text-xs font-mono text-primary">--template react</span>
-                <h3 className="card-title text-base mt-1">React 19 app</h3>
-                <p className="text-sm text-base-content/65 text-pretty">
-                  For interactive apps, dashboards, and prototypes. Vite 8, TypeScript 5.9 strict,
-                  Tailwind 4, React Router 7, Vitest 5, token-literal lint, and copy-slop lint.
-                </p>
-              </div>
-            </div>
-          </div>
+          <KitBuilder
+            template={template}
+            accent={accent}
+            onTemplate={setTemplate}
+            onAccent={setAccent}
+          />
         </section>
 
         {/* Design Quality Skill */}
@@ -274,31 +268,22 @@ References bundled inside the skill:
           </div>
         </section>
 
-        {/* Structure */}
-        <section className="mb-20 max-w-xl">
-          <h2 className="text-lg font-semibold mb-6 text-balance text-base-content">Structure</h2>
-          <CodeBlock>{`AGENTS.md                # operating manual (CLAUDE.md imports @AGENTS.md)
-design.md                # Creative North Star + gates G1–G20
-intent.md                # product scope law (audience, one job, out of scope)
-claudecraft.json         # kit version + answers for 3-way \`upgrade\`
-.claude/
-├── hooks/design-lint.mjs
-├── settings.json        # safe permissions + PostToolUse hook
-└── skills/design-quality/
-    ├── SKILL.md
-    └── references/      # visual-critic, composition-palette, copy-tells
-scripts/
-└── verify.mjs           # single silent verification gate
-src/
-└── styles/global.css    # Tailwind 4 @theme tokens (light + dark)`}</CodeBlock>
-        </section>
-
         {/* Credits */}
         <section className="mb-20 max-w-xl">
           <h2 className="text-lg font-semibold mb-6 text-balance text-base-content">Credits</h2>
           <p className="text-base-content/70 mb-6 text-pretty">
-            Built on the best open tools in the ecosystem and lessons learned shipping hundreds of
-            agent-built sites and apps.
+            claudecraft is a{' '}
+            <a
+              href="https://wcgw.fun"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="link link-hover text-base-content focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded"
+              onClick={trackLink('credit_wcgw')}
+            >
+              WCGW
+            </a>{' '}
+            tool. The kit is ported from the starter WCGW builds its own sites with, and stands on
+            these open tools:
           </p>
 
           <div className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-base-content/55">
@@ -367,7 +352,19 @@ src/
         {/* Footer */}
         <footer className="pt-10 border-t border-base-200 text-sm text-base-content/50">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-            <span>Made by a designer who got tired of the slop</span>
+            <span>
+              A{' '}
+              <a
+                href="https://wcgw.fun"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-primary focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded transition-colors"
+                onClick={trackLink('footer_wcgw')}
+              >
+                WCGW
+              </a>{' '}
+              tool, made by a designer who got tired of the slop
+            </span>
             <div className="flex items-center gap-4">
               <a
                 href="https://github.com/raduceuca/claudecraft"
